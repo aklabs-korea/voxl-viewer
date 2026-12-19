@@ -1,6 +1,6 @@
 // The tab row along the top of a viewer window: a tab per screen, the one on show lit, and
-// Full | Sharp at the right when the machine has Sharp streams. A click does what F1..F9 and the
-// switcher's panel do. Only in a window, on a machine with more than one screen: full screen keeps
+// Full | Sharp at the right when the machine has Sharp streams. A click on another screen's tab does
+// what F1..F9 and the switcher's panel do; on the one on show, nothing (its key steps its part). Only in a window, on a machine with more than one screen: full screen keeps
 // the whole monitor for the picture (the edge tab is there instead). It never takes the keyboard,
 // so keys keep going to the remote.
 namespace VoxlViewer;
@@ -113,7 +113,7 @@ sealed class ScreenTabs : Control
         base.OnMouseUp(e);
         if (e.Button != MouseButtons.Left) return;
         var what = Hit(e.Location);
-        if (what >= 0) viewer.SwitchTo(what);
+        if (what >= 0 && what != viewer.Row) viewer.SwitchTo(what); // the one on show: nothing (its key steps its part)
         else if (what is -1 or -2) ViewerForm.SetSharp(what == -2);
         viewer.FocusPicture();
     }
