@@ -336,8 +336,8 @@ sealed class PanelPane : Slide
         for (var i = 0; i < m.Screens.Count; i++)
         {
             var n = i;
-            // The one on show steps to its next part, as its key does (Reload connects it again).
-            items.Add((i == viewer.Row, (i + 1).ToString(), m.Screens[i].Name, ViewerForm.Shortcut(i), () => viewer.SwitchTo(n), false));
+            // The one on show does nothing: only its key steps its part, so a stray click can't (Reload connects it again).
+            items.Add((i == viewer.Row, (i + 1).ToString(), m.Screens[i].Name, ViewerForm.Shortcut(i), () => { if (n != viewer.Row) viewer.SwitchTo(n); }, false));
         }
         var commands = items.Count;
         if (m.HasSharp) items.Add((false, "", "Full | Sharp", "", null, true));

@@ -109,8 +109,7 @@ To switch screens:
   its parts (below).
 - **The edge tab**, in full screen: rest the pointer for a moment in the middle of the window's top
   edge, and a tab slides in with the screen's name. Click it for the panel: the machine's screens,
-  Full | Sharp, Full screen and Settings. Clicking the screen on show steps its part (below);
-  Reload connects it again.
+  Full | Sharp, Full screen and Settings. Reload connects the screen on show again.
 
 The tab row and the edge tab never take the keyboard, so typing keeps going to the remote. It doesn't come while a
 mouse button is held, and after a click at the edge, or once it has been left alone, it waits
@@ -131,7 +130,8 @@ the graphics card, even when the machine decodes Full on the CPU.
 
 ### Part of a screen
 
-A screen's key or tab again shows part of it: **Whole**, **Left half**, **Right half**, then the
+A screen's key again shows part of it (on the Mac, iPhone and iPad, its tab again too; on Windows a
+click on the screen on show does nothing, so a stray click can't change the view): **Whole**, **Left half**, **Right half**, then the
 **window** under the remote machine's pointer, then Whole again. The window's title (on the iPhone and iPad, the tab) and the note
 in the middle say which. Each screen keeps its part while you look at another. The stream stays
 the same: the app zooms into the picture it already has, so a switch is instant and nobody else

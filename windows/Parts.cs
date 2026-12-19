@@ -1,4 +1,4 @@
-// Part of a screen: the screen's key (F1..F9) or its tab again steps Whole, Left half, Right half,
+// Part of a screen: the screen's key (F1..F9) again steps Whole, Left half, Right half,
 // the window under the remote's pointer, Whole. Each screen keeps its part. The stream doesn't
 // change: the page zooms into it (shared/part.js, embedded), so a switch is instant and nobody
 // else's view changes.

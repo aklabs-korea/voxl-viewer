@@ -2,7 +2,7 @@
 // WebView2, and adds only what a browser tab can't do:
 // - F1..F9, the tab row (ScreenTabs.cs) and, in full screen, a tab at the window's edge
 //   (Switcher.cs) go to the machine's screens, Full or Sharp; a chip in the middle names the
-//   screen while it connects; the screen's key or tab again shows part of it (Parts.cs);
+//   screen while it connects; the screen's key again shows part of it (Parts.cs);
 // - WebView2's browser shortcuts are off, so Ctrl+W/T/R/F5 reach the remote machine;
 // - for a Mac, the Win key reaches the page as the Mac's Control key (WinKeys.cs);
 // - F11 is borderless full screen; the window menu (click the icon or right-click the title bar)
@@ -304,7 +304,8 @@ sealed partial class ViewerForm : Form
         core.Navigate(WithStats(shownUrl, stats));
     }
 
-    // F1..F9, a tab, or a screen in the switcher's panel: that screen, or the next part of the one on show.
+    // F1..F9, a tab, or a screen in the switcher's panel: that screen, or the next part of the one on show
+    // (only its key gets here for the one on show: the tab row and the panel leave it as it is).
     public void SwitchTo(int to)
     {
         if (to >= machine.Screens.Count) chip.Say($"{machine.Name} has no screen {to + 1}", 1500);
